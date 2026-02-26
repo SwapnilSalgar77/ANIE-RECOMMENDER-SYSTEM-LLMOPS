@@ -1,17 +1,4 @@
 venv01/
 logs/
 ANIME_RECOMMENDER.egg-info/
-.envvenv01/
-.venv/
-venv/
-__pycache__/
-*.pyc
-.DS_Store
-.env
-venv01/
-.venv/
-venv/
-__pycache__/
-*.pyc
-.DS_Store
 .env

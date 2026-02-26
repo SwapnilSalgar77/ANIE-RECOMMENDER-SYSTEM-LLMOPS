@@ -1,4 +1,18 @@
-venv01/
-logs/
-ANIME_RECOMMENDER.egg-info/
+# secrets
 .env
+.env.*
+
+# python
+__pycache__/
+*.pyc
+
+# virtual env
+venv/
+.venv/
+
+# mac
+.DS_Store
+
+# logs
+*.log
+venv01/
